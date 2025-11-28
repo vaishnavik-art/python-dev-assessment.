@@ -6,12 +6,12 @@ This repository is for my developer assessment tasks.
  project focuses on providing a brief summary of the functionality of  git and version control basics and outcomes achieved.
 
  ## Completed Tasks
- **[Task-1.2-git basics]**(hello.py)
- **[Task-1.3-git basics]**(bad_style.py)
- **[Task-2.1-dsa]**(dsa_challenges.py)
- **[Task-2.2-oop]**(book_store.py)
- **[Task-2.3-error-debug]**(debug_errors.py)
- **[Task-3.1-api-interaction]**(api_client.py)
+ [Task-1.2-git basics](./hello.py)
+[Task-1.3-git basics](./bad_style.py)
+ [Task-2.1-dsa](./dsa_challenges.py)
+ [Task-2.2-oop](./book_store.py)
+ [Task-2.3-error-debug](./debug_errors.py)
+ [Task-3.1-api-interaction](./api_client.py)
 
 # Git clone - https://github.com/vaishnavik-art/python-dev-assessment..git
 
